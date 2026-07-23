@@ -2,6 +2,8 @@
 
 Orchestration repo for [Wordles with Friends](http://wordles.dev/). This repo doesn't contain application code — it houses the Docker Compose files, scripts, and configuration needed to run the full stack (backend + clients) locally as a single end-to-end environment, and will eventually drive CI testing of features in ephemeral environments.
 
+Project documentation lives in [`docs/`](docs/index.md), published at [hannahscovill.github.io/orchestra](https://hannahscovill.github.io/orchestra).
+
 ## Layout
 
 ```
